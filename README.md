@@ -19,3 +19,9 @@ project2/
 - Python 3.x
 - Jupyter Notebook
 - pandas, numpy, matplotlib, seaborn, scikit-learn
+
+## How to Run
+
+1. Clone the repo and open a terminal in the project root.
+2. Launch Jupyter: `jupyter notebook`
+3. Open `age_gender_distortion_assignment_Spyropoulou.ipynb` and run all cells.
